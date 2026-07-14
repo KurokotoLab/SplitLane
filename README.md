@@ -2,7 +2,7 @@
 
 **Selective VPN routing for macOS.** Route only the traffic you choose — specific IPs, CIDRs, or domains — through your VPN, and leave everything else on your normal connection.
 
-🌐 Website: `<Coming Soon>` · 📥 [Download the latest release](https://github.com/KurokotoLab/SplitLane/releases/latest)
+🌐 Website: `https://www.kurokoto.com/splitlane/` · 📥 [Download the latest release](https://github.com/KurokotoLab/SplitLane/releases/latest)
 
 ## Why SplitLane
 
@@ -29,7 +29,7 @@ The app and disk image are Developer ID–signed and notarized by Apple. Updates
 
 ## Pricing
 
-SplitLane is a one-time purchase with a free trial mode (up to 3 rules, no time limit). See `<Coming Soon>` for current pricing. License keys work on your Macs without subscriptions.
+SplitLane is a one-time purchase with a free trial mode (up to 3 rules, no time limit). See `https://www.kurokoto.com/splitlane/#pricing` for current pricing. License keys work on your Macs without subscriptions.
 
 ## Uninstall
 
@@ -37,8 +37,8 @@ Settings > Helper > Uninstall removes the helper, all applied routes, and the he
 
 ## Support
 
-- FAQ & documentation: `<Coming Soon>/faq`
-- Issues & questions: `<Coming Soon>`
+- FAQ & documentation: `https://www.kurokoto.com/splitlane/guide/`
+- Issues & questions: `https://github.com/KurokotoLab/SplitLane/issues`
 - When reporting a problem, please attach a diagnostics report (Diagnostics > Export Report — it's masked and in English)
 
 ---
@@ -53,7 +53,7 @@ Settings > Helper > Uninstall removes the helper, all applied routes, and the he
 
 **インストール**: [最新リリース](https://github.com/KurokotoLab/SplitLane/releases/latest)から `SplitLane.dmg` をダウンロード → アプリケーションへドラッグ → 初回起動時の案内に従い、「システム設定 > ログイン項目と機能拡張」でヘルパーを許可してください。
 
-価格・FAQ・サポートは `<Coming Soon>` をご覧ください。試用モード(ルール3件まで・期限なし)で購入前にお試しいただけます。
+価格・FAQ・サポートは `https://www.kurokoto.com/ja/splitlane/` をご覧ください。試用モード(ルール3件まで・期限なし)で購入前にお試しいただけます。
 
 ---
 
